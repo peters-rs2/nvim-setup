@@ -1,0 +1,8 @@
+# local ignores - peters-rs2
+*.log
+*.bak
+build/
+.vscode/
+.env.local
+lazy-lock.json
+.DS_Store
